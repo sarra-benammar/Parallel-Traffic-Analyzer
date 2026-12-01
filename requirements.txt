@@ -1,0 +1,9 @@
+pyspark==3.5.3
+findspark==2.0.1
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+plotly
+scikit-learn
